@@ -1,0 +1,25 @@
+@use "variables" as *;
+@use "mixins" as *;
+
+@use "base/reset";
+@use "base/typography";
+@use "base/utilities";
+
+@use "components/guide-sidebar";
+@use "components/guide-image-viewer";
+@use "components/guide-navigation";
+@use "components/guide-modal";
+
+.impuls-guide-page {
+  margin: 0 !important;
+  padding: 0 !important;
+  overflow: hidden;
+  min-height: 100vh;
+}
+
+.impuls-guide {
+  display: flex;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+}

@@ -1,0 +1,32 @@
+{
+  "name": "impuls-guides",
+  "version": "1.0.10",
+  "description": "Интерактивные гайды для платформы Импульс",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "eslint src/js/**/*.js",
+    "lint:fix": "eslint src/js/**/*.js --fix",
+    "stylelint": "stylelint src/scss/**/*.scss",
+    "stylelint:fix": "stylelint src/scss/**/*.scss --fix"
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.4.16",
+    "cssnano": "^6.0.1",
+    "eslint": "^8.54.0",
+    "eslint-config-prettier": "^9.0.0",
+    "postcss": "^8.4.31",
+    "prettier": "^3.1.0",
+    "sass": "^1.69.0",
+    "stylelint": "^14.16.1",
+    "stylelint-config-prettier": "^9.0.5",
+    "stylelint-config-standard-scss": "^10.0.0",
+    "terser": "^5.43.1",
+    "vite": "^5.0.0"
+  },
+  "dependencies": {
+    "intl-tel-input": "^25.15.1"
+  }
+}

@@ -1,0 +1,78 @@
+/**
+ * Переменные SCSS
+ */
+
+$primary-color: #9683D7;
+$primary-color-light: #B3A3E8;
+$primary-color-light-dist: #D9D3EB;
+$white-color: #ffffff;
+$secondary-color: #FBF4FF;
+$success-color: #28a745;
+$warning-color: #ffc107;
+$error-color: #D32C36;
+
+$text-color: #383838;
+$text-black: #000;
+$text-white: #fff;
+$text-muted: #666666;
+
+$background-color: #F2F0F4;
+$background-white: #ffffff;
+$background-dark: #DEDAE8;
+$background-modal: #f9f9f9;
+$light-gray: #f5f5f5;
+
+$border-color: #787676;
+$border-card: #F4F4F4;
+$border-accent: #9683D7;
+
+$font-family-primary: 'Montserrat', sans-serif;
+$font-family-secondary: 'Inter', sans-serif;
+$font-family-icons: 'MaterialIcons', sans-serif;
+
+$font-size-base: 16px;
+$font-size-xxs: 10px;
+$font-size-xs: 12px;
+$font-size-sm: 14px;
+$font-size-lg: 18px;
+$font-size-xl: 24px;
+$font-size-xxl: 32px;
+$font-size-xxxl: 40px;
+
+$line-height-base: 1.6;
+$line-height-sm: 1.2;
+
+$font-weight-regular: 400;
+$font-weight-medium: 500;
+$font-weight-semibold: 600;
+$font-weight-bold: 700;
+$font-weight-extrabold: 800;
+$font-weight-black: 900;
+
+$spacing-xs: 4px;
+$spacing-sm: 8px;
+$spacing-md: 16px;
+$spacing-lg: 24px;
+$spacing-xl: 32px;
+$spacing-xxl: 48px;
+
+$container-max-width: 1202px;
+$container-padding: $spacing-sm;
+
+$border-radius: 10px;
+$border-radius-xs: 5px;
+$border-radius-sm: 8px;
+$border-radius-md: 12px;
+$border-radius-lg: 16px;
+
+$box-shadow: 0px 1.9px 2.85px 0px #0000002B;
+
+$transition-base: all 0.2s linear;
+
+$breakpoint-xs: 360px;
+$breakpoint-sm: 576px;
+$breakpoint-md: 768px;
+$breakpoint-lg: 992px;
+$breakpoint-xl: 1200px;
+$breakpoint-xxl: 1400px;
+$breakpoint-xxxl: 1600px;

@@ -1,0 +1,136 @@
+@use "variables";
+
+@mixin media-up($breakpoint) {
+  @if $breakpoint == xs {
+    @media (min-width: variables.$breakpoint-xs) { @content; }
+  } @else if $breakpoint == sm {
+    @media (min-width: variables.$breakpoint-sm) { @content; }
+  } @else if $breakpoint == md {
+    @media (min-width: variables.$breakpoint-md) { @content; }
+  } @else if $breakpoint == lg {
+    @media (min-width: variables.$breakpoint-lg) { @content; }
+  } @else if $breakpoint == xl {
+    @media (min-width: variables.$breakpoint-xl) { @content; }
+  } @else if $breakpoint == xxl {
+    @media (min-width: variables.$breakpoint-xxl) { @content; }
+  } @else if $breakpoint == xxxl {
+    @media (min-width: variables.$breakpoint-xxxl) { @content; }
+  }
+}
+
+@mixin media-down($breakpoint) {
+  @if $breakpoint == xs {
+    @media (max-width: (variables.$breakpoint-xs - 1px)) { @content; }
+  } @else if $breakpoint == sm {
+    @media (max-width: (variables.$breakpoint-sm - 1px)) { @content; }
+  } @else if $breakpoint == md {
+    @media (max-width: (variables.$breakpoint-md - 1px)) { @content; }
+  } @else if $breakpoint == lg {
+    @media (max-width: (variables.$breakpoint-lg - 1px)) { @content; }
+  } @else if $breakpoint == xl {
+    @media (max-width: (variables.$breakpoint-xl - 1px)) { @content; }
+  } @else if $breakpoint == xxl {
+    @media (max-width: (variables.$breakpoint-xxl - 1px)) { @content; }
+  }
+}
+
+@mixin flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@mixin flex-between {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+@mixin flex-column {
+  display: flex;
+  flex-direction: column;
+}
+
+@mixin text-truncate {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+@mixin button-base {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: variables.$spacing-sm variables.$spacing-md;
+  border: none;
+  border-radius: variables.$border-radius;
+  font-family: variables.$font-family-primary;
+  font-size: variables.$font-size-base;
+  font-weight: variables.$font-weight-medium;
+  line-height: 1;
+  text-decoration: none;
+  cursor: pointer;
+  transition: variables.$transition-base;
+  user-select: none;
+
+  &:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+  }
+}
+
+@mixin button-variant($bg-color, $text-color: white, $hover-bg: null) {
+  background-color: $bg-color;
+  color: $text-color;
+
+  &:hover:not(:disabled) {
+    background-color: $hover-bg or rgba($bg-color, 0.8);
+  }
+}
+
+@mixin input-base {
+  width: 100%;
+  padding: variables.$spacing-sm variables.$spacing-md;
+  border: 1px solid variables.$border-color;
+  border-radius: variables.$border-radius;
+  font-family: variables.$font-family-primary;
+  font-size: variables.$font-size-base;
+  line-height: variables.$line-height-base;
+  transition: variables.$transition-base;
+
+  &:focus {
+    outline: none;
+    border-color: variables.$primary-color;
+    box-shadow: 0 0 0 3px rgba(variables.$primary-color, 0.1);
+  }
+}
+
+@mixin scrollbar {
+  padding-right: 9px;
+
+  &::-webkit-scrollbar {
+    width: 4px;
+    height: 100%;
+  }
+
+  &::-webkit-scrollbar-thumb {
+    background-color: variables.$primary-color;
+    border-radius: 10px;
+  }
+
+  &::-webkit-scrollbar-track {
+    background-color: variables.$background-white;
+    border-radius: 10px;
+  }
+}
+
+@mixin font-face($family, $file, $weight: normal, $style: normal, $display: swap) {
+  @font-face {
+    font-family: $family;
+    src: url("#{$file}.woff2") format("woff2"),
+         url("#{$file}.woff") format("woff");
+    font-weight: $weight;
+    font-style: $style;
+    font-display: $display;
+  }
+}
